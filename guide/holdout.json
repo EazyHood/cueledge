@@ -1,0 +1,436 @@
+{
+  "manifest": "1f65ee27be4b2b15a1136fc7e4e1ee0a0aa12b4db86ab947211e7ef70ff642e4",
+  "model": "660512b7a40ceecb0ed1a6f238940d6a0538d5bc010b3bedae9f05a7bbcb2f53",
+  "wasm": "1e052bd6f9b47cb17914e54ec3d35144207da8d7d2b3e20d841dd2b6bf9dd816",
+  "backend": "WASM SIMD",
+  "input": [
+    448,
+    252
+  ],
+  "threshold": 0.3,
+  "overlap": 0.3,
+  "slices": {
+    "all": {
+      "boxes": 690,
+      "hits": 430,
+      "decoys": 104,
+      "falseAlarms": 64
+    },
+    "waveform": {
+      "boxes": 156,
+      "hits": 70,
+      "decoys": 16,
+      "falseAlarms": 16
+    },
+    "light": {
+      "boxes": 345,
+      "hits": 202,
+      "decoys": 52,
+      "falseAlarms": 36
+    },
+    "regular": {
+      "boxes": 230,
+      "hits": 166,
+      "decoys": 26,
+      "falseAlarms": 16
+    },
+    "14–19": {
+      "boxes": 310,
+      "hits": 169,
+      "decoys": 0,
+      "falseAlarms": 0
+    },
+    "straight": {
+      "boxes": 648,
+      "hits": 424,
+      "decoys": 0,
+      "falseAlarms": 0
+    },
+    "20–29": {
+      "boxes": 150,
+      "hits": 132,
+      "decoys": 0,
+      "falseAlarms": 0
+    },
+    "angled": {
+      "boxes": 42,
+      "hits": 6,
+      "decoys": 0,
+      "falseAlarms": 0
+    },
+    "30+": {
+      "boxes": 30,
+      "hits": 26,
+      "decoys": 0,
+      "falseAlarms": 0
+    },
+    "small": {
+      "boxes": 230,
+      "hits": 128,
+      "decoys": 26,
+      "falseAlarms": 16
+    },
+    "9–13": {
+      "boxes": 200,
+      "hits": 103,
+      "decoys": 0,
+      "falseAlarms": 0
+    },
+    "muted": {
+      "boxes": 230,
+      "hits": 136,
+      "decoys": 26,
+      "falseAlarms": 16
+    },
+    "blank": {
+      "boxes": 0,
+      "hits": 0,
+      "decoys": 26,
+      "falseAlarms": 16
+    },
+    "dark": {
+      "boxes": 345,
+      "hits": 228,
+      "decoys": 52,
+      "falseAlarms": 28
+    },
+    "coast": {
+      "boxes": 78,
+      "hits": 41,
+      "decoys": 24,
+      "falseAlarms": 8
+    },
+    "notebook": {
+      "boxes": 222,
+      "hits": 115,
+      "decoys": 16,
+      "falseAlarms": 8
+    },
+    "drafting": {
+      "boxes": 120,
+      "hits": 103,
+      "decoys": 16,
+      "falseAlarms": 8
+    },
+    "fern": {
+      "boxes": 60,
+      "hits": 55,
+      "decoys": 16,
+      "falseAlarms": 12
+    },
+    "optics": {
+      "boxes": 54,
+      "hits": 46,
+      "decoys": 16,
+      "falseAlarms": 12
+    }
+  },
+  "blanks": [
+    {
+      "id": "holdout-04",
+      "active": 181,
+      "total": 7056
+    },
+    {
+      "id": "holdout-08",
+      "active": 196,
+      "total": 7056
+    },
+    {
+      "id": "holdout-12",
+      "active": 74,
+      "total": 7056
+    },
+    {
+      "id": "holdout-16",
+      "active": 93,
+      "total": 7056
+    },
+    {
+      "id": "holdout-20",
+      "active": 61,
+      "total": 7056
+    },
+    {
+      "id": "holdout-24",
+      "active": 63,
+      "total": 7056
+    },
+    {
+      "id": "holdout-28",
+      "active": 68,
+      "total": 7056
+    },
+    {
+      "id": "holdout-32",
+      "active": 72,
+      "total": 7056
+    },
+    {
+      "id": "holdout-36",
+      "active": 1187,
+      "total": 7056
+    },
+    {
+      "id": "holdout-40",
+      "active": 1203,
+      "total": 7056
+    },
+    {
+      "id": "holdout-44",
+      "active": 118,
+      "total": 7056
+    },
+    {
+      "id": "holdout-48",
+      "active": 97,
+      "total": 7056
+    }
+  ],
+  "scenes": [
+    {
+      "id": "holdout-01",
+      "labelHits": "11111110000000000000111111",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-02",
+      "labelHits": "00100110000000000000011011",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-03",
+      "labelHits": "00110110000000000000011111",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-04",
+      "labelHits": "",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-05",
+      "labelHits": "11111110000011111111111111",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-06",
+      "labelHits": "00101110000000000000011111",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-07",
+      "labelHits": "11110110000000000000011111",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-08",
+      "labelHits": "",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-09",
+      "labelHits": "1111110000001",
+      "decoyHits": "001"
+    },
+    {
+      "id": "holdout-10",
+      "labelHits": "1111100000000",
+      "decoyHits": "001"
+    },
+    {
+      "id": "holdout-11",
+      "labelHits": "1111110000000",
+      "decoyHits": "001"
+    },
+    {
+      "id": "holdout-12",
+      "labelHits": "",
+      "decoyHits": "001"
+    },
+    {
+      "id": "holdout-13",
+      "labelHits": "1111110011101",
+      "decoyHits": "001"
+    },
+    {
+      "id": "holdout-14",
+      "labelHits": "1111100000001",
+      "decoyHits": "001"
+    },
+    {
+      "id": "holdout-15",
+      "labelHits": "1111110000001",
+      "decoyHits": "001"
+    },
+    {
+      "id": "holdout-16",
+      "labelHits": "",
+      "decoyHits": "001"
+    },
+    {
+      "id": "holdout-17",
+      "labelHits": "1110100101010101010101010010101001111",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-18",
+      "labelHits": "1100100101010101010101010010101000101",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-19",
+      "labelHits": "1110100101010000010101010010101000111",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-20",
+      "labelHits": "",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-21",
+      "labelHits": "1110100101010101010101010110111001111",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-22",
+      "labelHits": "1110100101010101010101010010101001111",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-23",
+      "labelHits": "1110100101010101010101010010101000111",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-24",
+      "labelHits": "",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-25",
+      "labelHits": "11111011011111111111",
+      "decoyHits": "10"
+    },
+    {
+      "id": "holdout-26",
+      "labelHits": "11111010001011111111",
+      "decoyHits": "10"
+    },
+    {
+      "id": "holdout-27",
+      "labelHits": "11111011011101111111",
+      "decoyHits": "10"
+    },
+    {
+      "id": "holdout-28",
+      "labelHits": "",
+      "decoyHits": "10"
+    },
+    {
+      "id": "holdout-29",
+      "labelHits": "11111111011111111111",
+      "decoyHits": "10"
+    },
+    {
+      "id": "holdout-30",
+      "labelHits": "11111011001011111111",
+      "decoyHits": "10"
+    },
+    {
+      "id": "holdout-31",
+      "labelHits": "11111011011111111111",
+      "decoyHits": "10"
+    },
+    {
+      "id": "holdout-32",
+      "labelHits": "",
+      "decoyHits": "10"
+    },
+    {
+      "id": "holdout-33",
+      "labelHits": "1111111110",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-34",
+      "labelHits": "1111111110",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-35",
+      "labelHits": "1111111110",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-36",
+      "labelHits": "",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-37",
+      "labelHits": "1111111111",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-38",
+      "labelHits": "1111111110",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-39",
+      "labelHits": "1111111110",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-40",
+      "labelHits": "",
+      "decoyHits": "01"
+    },
+    {
+      "id": "holdout-41",
+      "labelHits": "111111111",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-42",
+      "labelHits": "111011111",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-43",
+      "labelHits": "111010111",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-44",
+      "labelHits": "",
+      "decoyHits": "11"
+    },
+    {
+      "id": "holdout-45",
+      "labelHits": "111110111",
+      "decoyHits": "10"
+    },
+    {
+      "id": "holdout-46",
+      "labelHits": "111010111",
+      "decoyHits": "10"
+    },
+    {
+      "id": "holdout-47",
+      "labelHits": "111010111",
+      "decoyHits": "10"
+    },
+    {
+      "id": "holdout-48",
+      "labelHits": "",
+      "decoyHits": "10"
+    }
+  ],
+  "blankArea": {
+    "active": 3413,
+    "total": 84672
+  }
+}

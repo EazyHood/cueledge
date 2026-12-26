@@ -1,0 +1,15 @@
+LEEME.md
+.env
+.env.*
+node_modules/
+scratch/
+.cache/
+.tmp/
+*.pyc
+__pycache__/
+.DS_Store
+*.pt
+*.tif
+*.bin
+*.npz
+*.log
