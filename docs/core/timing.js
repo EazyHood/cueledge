@@ -26,7 +26,10 @@ function check(row,prior,line) {
   if(typeof row.text!=='string'||!row.text.trim()||row.text.split('\n').some(s=>!s.trim()))
     throw new TrackError('empty',line)
   if(row.text.length>1500)throw new TrackError('length',line)
-  if(/<(?=[^\s=\d.,+−-])|<\d+:\d+|-->|\{\\[^}]*\}|&(?:#(?:\d+|x[0-9a-f]+)|\w+);/iu.test(row.text))
+  // Keep literal comparisons such as 2<x<3. A delimited tag-like
+  // construct (including an escaped WebVTT annotation) is ambiguous
+  // when re-exported to SRT. Reject it along with timed spans.
+  if(/<(?=[^\s=\d.,+−-])[^<>\n]*>|<\d+:\d+|-->|\{\\[^}]*\}|&(?:#(?:\d+|x[0-9a-f]+)|\w+);/iu.test(row.text))
     throw new TrackError('markup',line)
   // Leave directionality of Arabic/Hebrew and emoji shaping to the browser.
   if(/[\x00-\x08\x0b-\x1f\x7f\ufeff\ufffd]/u.test(row.text))

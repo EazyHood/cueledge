@@ -57,3 +57,22 @@ test('Jump buttons never send a learner in the opposite direction',()=>{
     assert.deepEqual(neighbors(rows,activeCue(rows,t),t),{prev,next})
   }
 })
+
+test('Compact variable comparisons round-trip as text',()=>{
+  for(const text of ['2<x<3','x<y','x<θ','x<π and k<2','-4≤x<n','x<y\nb<a','x<y\nb>a']){
+    const rows=[{start:0,end:4200,text}]
+    const srt='1\n00:00:00,000 --> 00:00:04,200\n'+text+'\n'
+    const vtt='WEBVTT\n\n00:00:00.000 --> 00:00:04.200\n'+text.replaceAll('<','&lt;')+'\n'
+    assert.deepEqual(parseTrack(srt),rows)
+    assert.deepEqual(parseTrack(vtt),rows)
+    assert.equal(toSRT(parseTrack(vtt)),srt)
+    assert.equal(toVTT(parseTrack(srt)),vtt)
+  }
+})
+test('A compact inequality does not allow annotations in either track',()=>{
+  for(const bad of ['<b>2<x<3</b>','<i>math','<v Cal>q','<ruby>xx</ruby>','<00:00:02.000>','<c.low>x</c>','<img src=x>']){
+    assert.throws(()=>parseTrack('1\n00:00:00,000 --> 00:00:03,000\n'+bad),e=>e.code==='markup')
+    assert.throws(()=>parseTrack('WEBVTT\n\n00:00.000 --> 00:03.000\n'+bad.replaceAll('<','&lt;')),e=>e.code==='markup')
+  }
+  assert.throws(()=>parseTrack('WEBVTT\n\n00:00.000 --> 00:03.000\n2<x<3'),e=>e.code==='markup')
+})

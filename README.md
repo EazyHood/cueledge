@@ -23,6 +23,8 @@ Choose **Open files**, a video and a separate track. The editor runs in English 
 | Interchange | Keeps the words and millisecond timing. SRT is renumbered. WebVTT identifiers, notes and metadata are omitted. Remove styling, positioning and unsupported markup first. |
 | Output | One viewable HTML, optional plain track files, a separate review JSON and a placement report. Original video bytes are included in the HTML. Base64 packaging adds roughly one third to the video size. |
 
+For inequalities like `2<x<3`, use plain characters in SRT and `2&lt;x&lt;3` in WebVTT. If both signs in a line resemble a formatting tag, add spaces around the signs to make the comparison explicit.
+
 **To resume tomorrow**, open the folder icon in Caption check and save your review as JSON. Reopen the original video and the same caption text and times in the same scan mode, then restore the JSON. It stores review flags, protected regions, preferences and fingerprints of the video and normalized track. Keep the title and original files separately. The student HTML is for playback. It omits review flags. The editor does not autosave.
 
 **Privacy.** The editor fetches its application assets, local model and example files from its host. Your selected video, captions and review are processed in the browser. The student file embeds the video, including its original audio and metadata, plus text, fonts and placement information. Review the content before sharing it. A recipient can extract that material. A hosting provider or learning platform might block downloads or interactive HTML, so check the delivery path with a browser first.
