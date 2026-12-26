@@ -36,7 +36,7 @@ export function packMask(map) {
 export function unpackMask(packed) {
   if(!packed)return null
   const [w,h,code]=packed
-  if(!Number.isInteger(w)||!Number.isInteger(h)||w<=0||h<=0||w>112||h>112)
+  if(!Number.isInteger(w)||!Number.isInteger(h)||w<=0||h<=0||w>160||h>160)
     throw Error('Map dimensions')
   const bits=atob(code)
   if(bits.length!==Math.ceil(w*h/8))throw Error('Map size')

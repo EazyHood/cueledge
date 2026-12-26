@@ -11,9 +11,10 @@ if(!dir)throw Error('node tools/holdout-score.mjs directory [result.json]')
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex')
 const json=readFileSync(join(dir,'holdout.json'))
 const {frames,width,height}=JSON.parse(json)
-const model=readFileSync('docs/model/text.json'), wasm=readFileSync('docs/model/conv.wasm')
+const baseline=process.argv.includes('--baseline')
+const model=readFileSync(baseline?'guide/first-model.json':'docs/model/text.json'), wasm=readFileSync('docs/model/conv.wasm')
 const net=await detector(JSON.parse(model),wasm)
-const {w,h}=frameSize(width,height)
+const {w,h}=frameSize(width,height,baseline?448:640)
 const canvas=createCanvas(w,h)
 const g=canvas.getContext('2d')
 g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high'
@@ -26,6 +27,7 @@ function score(groups,ok,field='boxes',success='hits'){
     tally[field]++;if(ok)tally[success]++
   }
 }
+const maps=new Map()
 for(const frame of frames){
   const png=readFileSync(join(dir,frame.file))
   assert.equal(hash(png),frame.sha256)
@@ -33,6 +35,15 @@ for(const frame of frames){
   assert.equal(img.width,width); assert.equal(img.height,height)
   g.drawImage(img,0,0,w,h)
   const grid=net.mask(luma(canvas.data()),w,h)
+  maps.set(frame.id,grid)
+}
+const frac=(grid,{x,y,w:bw,h:bh})=>{
+  const r={x:x/width,y:y/height,w:bw/width,h:bh/height}
+  return markedArea(grid,r)/(r.w*r.h*grid.w*grid.h)
+}
+for(const frame of frames){
+  const grid=maps.get(frame.id)
+  const behind=maps.get(frame.pairedBlank)
   function fraction({x,y,w:bw,h:bh}){
     const r={x:x/width,y:y/height,w:bw/width,h:bh/height}
     return markedArea(grid,r)/(r.w*r.h*grid.w*grid.h)
@@ -41,7 +52,9 @@ for(const frame of frames){
   const right=frame.text.map(box=>{
     const yes=fraction(box)>=summary.overlap
     const bucket=box.px<14?'9–13':box.px<20?'14–19':box.px<30?'20–29':'30+'
-    score([...keys,bucket,box.degrees?'angled':'straight'],yes)
+    score([...keys,bucket,box.degrees?'angled':'straight',
+      [...box.label].length<=2?'1–2 chars':[...box.label].length<=5?'3–5 chars':'6+ chars'],yes)
+    if(behind)score(['background at same label position'],frac(behind,box)>=summary.overlap)
     return +yes
   })
   const falseAlarms=frame.decoys.map(box=>{
@@ -53,7 +66,9 @@ for(const frame of frames){
     const active=grid.data.reduce((a,b)=>a+b,0)
     blanks.push({id:frame.id,active,total:grid.data.length})
   }
-  summary.scenes.push({id:frame.id,labelHits:right.join(''),decoyHits:falseAlarms.join('')})
+  summary.scenes.push({id:frame.id,labelHits:right.join(''),decoyHits:falseAlarms.join(''),
+    coverage:frame.text.map(box=>+frac(grid,box).toFixed(6)),
+    matchedBlank:behind?frame.text.map(box=>+frac(behind,box).toFixed(6)):[]})
 }
 summary.blankArea={active:blanks.reduce((sum,b)=>sum+b.active,0),total:blanks.reduce((sum,b)=>sum+b.total,0)}
 console.table(slices)

@@ -1,12 +1,13 @@
 // Model runner shared by the editor, worker and offline benchmarks.
 // Each frame enters as luma bytes and leaves as a fourth-resolution grid.
-const SHAPE=[[1,8,5,2],[8,12,3,2],[12,16,3,1],[16,16,3,1],
+const ORIGINAL=[[1,8,5,2],[8,12,3,2],[12,16,3,1],[16,16,3,1],
   [16,16,3,1],[16,12,3,1],[12,1,1,1]]
-const MAX=448
+const EXTENDED=[...ORIGINAL.slice(0,5),[16,16,3,1],[16,16,3,1],...ORIGINAL.slice(5)]
+const MAX=640
 
-export function frameSize(width,height) {
+export function frameSize(width,height,side=MAX) {
   if(!(width>0 && height>0 && Number.isFinite(width+height))) throw Error('Dimensions')
-  const unit=MAX/Math.max(width,height)
+  const unit=side/Math.max(width,height)
   const round=n=>Math.max(4,Math.round(unit*n/4)*4)
   return {w:round(width),h:round(height)}
 }
@@ -20,8 +21,9 @@ export function luma(rgba) {
 
 function unpack(model) {
   const {version,layers,weights,scale,parameters,threshold}=model
-  if(version!==1 || JSON.stringify(layers)!==JSON.stringify(SHAPE) || !(threshold>0&&threshold<1)
-    || parameters!==9221 || scale!==127.5) throw Error('Unknown detector')
+  const original=parameters===9221
+  if(version!==1 || JSON.stringify(layers)!==JSON.stringify(original?ORIGINAL:EXTENDED) || !(threshold>0&&threshold<1)
+    || (!original && parameters!==13861) || scale!==127.5) throw Error('Unknown detector')
   const data=Uint8Array.from(atob(weights),c=>c.charCodeAt(0))
   if(data.length!==parameters*4) throw Error('Invalid parameters')
   const view=new DataView(data.buffer)
@@ -70,7 +72,7 @@ export async function detector(model,bytes) {
       ||!(input instanceof Uint8Array)||input.length!==w*h) throw Error('Unexpected frame dimensions')
     let src=start,dst=other,at=base
     for(let i=0;i<input.length;i++)heap[start+i]=input[i]/127.5-1
-    for(const [ni,no,k,s] of SHAPE){
+    for(const [ni,no,k,s] of model.layers){
       if(wasm)wasm.conv(src*4,dst*4,at*4,w,h,ni,no,k,s)
       else scalar(heap,src,dst,at,w,h,ni,no,k,s)
       w/=s; h/=s

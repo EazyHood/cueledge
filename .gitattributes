@@ -6,3 +6,5 @@
 *.wasm binary
 *.jpg binary
 *.zip binary
+guide/first-model.json -text
+docs/model/text.json -text

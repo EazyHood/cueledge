@@ -16,7 +16,7 @@ from torch import nn
 # [input channels, output channels, filter size, stride].
 # No padding is baked into the model. The runner applies symmetric same padding.
 LAYERS = [(1,8,5,2),(8,12,3,2),(12,16,3,1),(16,16,3,1),
-          (16,16,3,1),(16,12,3,1),(12,1,1,1)]
+          (16,16,3,1),(16,16,3,1),(16,16,3,1),(16,12,3,1),(12,1,1,1)]
 
 
 def network():
@@ -43,10 +43,10 @@ def export(net,path,thr,seed):
                        fused.bias.detach().cpu().numpy().flatten()])
     weights=np.concatenate(floats).astype('<f4')
     assert np.isfinite(weights).all()
-    payload=dict(version=1,name='CueLedge Text 1',seed=seed,layout='HWIO,bias',layers=LAYERS,scale=127.5,
+    payload=dict(version=1,name='CueLedge Text 2',seed=seed,layout='HWIO,bias',layers=LAYERS,scale=127.5,
                  threshold=round(float(thr),2),parameters=len(weights),
                  weights=base64.b64encode(weights.tobytes()).decode('ascii'))
-    path.write_text(json.dumps(payload,separators=(',',':'))+'\n',encoding='utf8')
+    path.write_text(json.dumps(payload,separators=(',',':'))+'\n',encoding='utf8',newline='\n')
     return len(weights)
 
 
@@ -54,8 +54,8 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument('input',type=Path,help='raw luma and mask pairs from sheets.mjs')
     parser.add_argument('output',type=Path,help='existing directory for model and metadata')
-    parser.add_argument('--epochs',type=int,default=26)
-    parser.add_argument('--seed',type=int,default=137)
+    parser.add_argument('--epochs',type=int,default=32)
+    parser.add_argument('--seed',type=int,default=991)
     parser.add_argument('--cpu',action='store_true')
     args=parser.parse_args()
     torch.manual_seed(args.seed)
