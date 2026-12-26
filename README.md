@@ -2,7 +2,9 @@
 
 **A caption can be correct and still hide the answer.** CueLedge helps teachers find those moments, protect important details and share a lesson that adapts when a student enlarges the text.
 
-[Open the editor](https://eazyhood.github.io/cueledge/) · [Abrir en español](https://eazyhood.github.io/cueledge/?lang=es) · [Classroom exercise](guide/lesson.md) · [Test evidence](guide/placement.md) · [Build log](guide/build-log.md)
+[Open the editor](https://eazyhood.github.io/cueledge/?lang=en) · [Abrir en español](https://eazyhood.github.io/cueledge/?lang=es) · [Classroom ZIP](https://github.com/EazyHood/cueledge/releases/download/v1.0.0/cueledge-classroom.zip) · [Test evidence](guide/placement.md) · [Build log](guide/build-log.md)
+
+![At the same instant the bottom caption hides the fraction. Adaptive moves the question to the top, revealing that half the disc is bright.](guide/comparison.jpg)
 
 ## Try it in a minute
 
@@ -11,6 +13,8 @@
 3. Choose **Compare sizes**. Inspect how often captions move. Try 150% or 200%. A safe teacher preference holds only while it fits. If the text moves too often, use **Below video** to keep it in one place.
 4. Open **Export lesson → Student view**. This preview runs the actual single-file reader. Change the width and text size. Choose an initial position, then **Download HTML**. With the same title and initial position, the preview and download reuse the same file. Open it in a modern browser without a connection.
 5. A student can play, seek, jump from the transcript, switch placement, hide captions or extract plain tracks. With focus in the player, **K** plays or pauses. Left and right seek by five seconds, or one second on the time slider.
+
+For a complete class try [A quarter of what?](guide/lesson.md). For a test that the detector misses, try [Find the missing dot](guide/practice.md) or [Encuentra el punto naranja](guide/aula.md). The classroom ZIP contains three self-contained readers and the drawing files for this exercise. The editor requires a web origin. Each exported reader works independently.
 
 ## Use your own lesson
 
@@ -59,6 +63,8 @@ npm run verify
 After changing player code, styles, fonts or license files, regenerate `docs/reader.json` with `npm run bundle`. Use [the browser procedure](guide/placement.md#repeat-the-experiment) to measure a new run. [Rebuild the lesson](guide/lesson.md#optional-rebuild) or [train the model](guide/model-card.md#rebuild-and-check) separately.
 
 ## Architecture
+
+![Edge showing the local detector output. Amber areas include both a label and some lunar terrain.](guide/editor.jpg)
 
 ```text
 Editor   video + VTT/SRT  →  decoded samples  →  local text detector
