@@ -26,7 +26,7 @@ function check(row,prior,line) {
   if(typeof row.text!=='string'||!row.text.trim()||row.text.split('\n').some(s=>!s.trim()))
     throw new TrackError('empty',line)
   if(row.text.length>1500)throw new TrackError('length',line)
-  if(/<(?=[^\s=])|-->|\{\\[^}]*\}|&(?:#(?:\d+|x[0-9a-f]+)|\w+);/iu.test(row.text))
+  if(/<(?=[^\s=\d.,+−-])|<\d+:\d+|-->|\{\\[^}]*\}|&(?:#(?:\d+|x[0-9a-f]+)|\w+);/iu.test(row.text))
     throw new TrackError('markup',line)
   // Leave directionality of Arabic/Hebrew and emoji shaping to the browser.
   if(/[\x00-\x08\x0b-\x1f\x7f\ufeff\ufffd]/u.test(row.text))
@@ -114,4 +114,10 @@ export function activeCue(rows,ms) {
     else hi=mid
   }
   return lo&&rows[lo-1].end>ms?lo-1:-1
+}
+
+export function neighbors(rows,index,ms) {
+  if(index>=0)return {prev:index-1,next:index+1<rows.length?index+1:-1}
+  const next=rows.findIndex(row=>row.start>ms)
+  return {prev:(next<0?rows.length:next)-1,next}
 }

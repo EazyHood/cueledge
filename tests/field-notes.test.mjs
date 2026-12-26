@@ -41,3 +41,19 @@ test('Unsupported constructs do not sneak through as plain text',()=>{
     assert.throws(()=>parseTrack('WEBVTT\n\n00:00.000 --> 00:04.000\n'+body))
   }
 })
+
+import {neighbors} from '../docs/core/timing.js'
+
+test('Compact numeric comparisons survive both plain formats',()=>{
+  const rows=parseTrack('WEBVTT\n\n00:00.000 --> 00:02.000\n3&lt;5 or &lt;10%')
+  assert.equal(rows[0].text,'3<5 or <10%')
+  assert.deepEqual(parseTrack(toVTT(rows)),rows)
+  assert.deepEqual(parseTrack(toSRT(rows)),rows)
+})
+
+test('Jump buttons never send a learner in the opposite direction',()=>{
+  const rows=[{start:1500,end:3500},{start:7000,end:8500}]
+  for(const [t,prev,next] of [[0,-1,0],[1500,-1,1],[3499,-1,1],[3500,0,1],[6999,0,1],[7000,0,-1],[8500,1,-1],[10000,1,-1]]){
+    assert.deepEqual(neighbors(rows,activeCue(rows,t),t),{prev,next})
+  }
+})

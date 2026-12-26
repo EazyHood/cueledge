@@ -1,0 +1,284 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "rows": [
+    {
+      "start": 4000,
+      "end": 8000,
+      "text": "Read the title. What does each red dot represent?",
+      "targets": [
+        {
+          "x": 446,
+          "y": 73,
+          "w": 1037,
+          "h": 49,
+          "kind": "label",
+          "label": "Annual Arctic Sea Ice Minimum Area"
+        },
+        {
+          "x": 310,
+          "y": 307,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "First annual minimum"
+        }
+      ]
+    },
+    {
+      "start": 8000,
+      "end": 12000,
+      "text": "Each dot shows a year's minimum ice area. Find the units.",
+      "targets": [
+        {
+          "x": 119,
+          "y": 444,
+          "w": 30,
+          "h": 212,
+          "kind": "label",
+          "label": "Millions km²"
+        }
+      ]
+    },
+    {
+      "start": 12000,
+      "end": 16000,
+      "text": "How many years apart are the 1990 and 1995 labels?",
+      "targets": [
+        {
+          "x": 621,
+          "y": 959,
+          "w": 85,
+          "h": 25,
+          "kind": "label",
+          "label": "1990"
+        },
+        {
+          "x": 772,
+          "y": 959,
+          "w": 84,
+          "h": 25,
+          "kind": "label",
+          "label": "1995"
+        }
+      ]
+    },
+    {
+      "start": 16000,
+      "end": 20000,
+      "text": "Five years. Is the 1990 dot above or below 6 million km²?",
+      "targets": [
+        {
+          "x": 621,
+          "y": 959,
+          "w": 85,
+          "h": 25,
+          "kind": "label",
+          "label": "1990"
+        },
+        {
+          "x": 173,
+          "y": 379,
+          "w": 19,
+          "h": 25,
+          "kind": "label",
+          "label": "6"
+        },
+        {
+          "x": 645,
+          "y": 440,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "Dot nearest the 1990 grid line"
+        }
+      ]
+    },
+    {
+      "start": 20000,
+      "end": 24000,
+      "text": "Below 6. Follow the sharp rise near 1995.",
+      "targets": [
+        {
+          "x": 772,
+          "y": 959,
+          "w": 84,
+          "h": 25,
+          "kind": "label",
+          "label": "1995"
+        },
+        {
+          "x": 797,
+          "y": 454,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "Start of the rise"
+        },
+        {
+          "x": 828,
+          "y": 260,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "Peak of the rise"
+        }
+      ]
+    },
+    {
+      "start": 24000,
+      "end": 28000,
+      "text": "Find 2005 and 2010. Watch the years in between.",
+      "targets": [
+        {
+          "x": 1073,
+          "y": 959,
+          "w": 85,
+          "h": 25,
+          "kind": "label",
+          "label": "2005"
+        },
+        {
+          "x": 1224,
+          "y": 959,
+          "w": 86,
+          "h": 25,
+          "kind": "label",
+          "label": "2010"
+        }
+      ]
+    },
+    {
+      "start": 28000,
+      "end": 32000,
+      "text": "The line dips below 4 million km², then rises again.",
+      "targets": [
+        {
+          "x": 172,
+          "y": 698,
+          "w": 20,
+          "h": 24,
+          "kind": "label",
+          "label": "4"
+        },
+        {
+          "x": 1133,
+          "y": 517,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "Peak before the dip"
+        },
+        {
+          "x": 1163,
+          "y": 751,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "Bottom of the dip"
+        },
+        {
+          "x": 1224,
+          "y": 609,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "Peak after the dip"
+        }
+      ]
+    },
+    {
+      "start": 33000,
+      "end": 37000,
+      "text": "Is the lowest dot above or below 3 million km²?",
+      "targets": [
+        {
+          "x": 172,
+          "y": 857,
+          "w": 20,
+          "h": 25,
+          "kind": "label",
+          "label": "3"
+        },
+        {
+          "x": 1316,
+          "y": 881,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "Lowest annual minimum in this series"
+        }
+      ]
+    },
+    {
+      "start": 37000,
+      "end": 41000,
+      "text": "Below 3. Count two ticks to the right of 2010 along the top.",
+      "targets": [
+        {
+          "x": 1224,
+          "y": 959,
+          "w": 86,
+          "h": 25,
+          "kind": "label",
+          "label": "2010"
+        },
+        {
+          "x": 1296,
+          "y": 153,
+          "w": 1,
+          "h": 20,
+          "kind": "control",
+          "label": "First minor tick after 2010"
+        },
+        {
+          "x": 1326,
+          "y": 153,
+          "w": 2,
+          "h": 20,
+          "kind": "control",
+          "label": "Second minor tick after 2010"
+        },
+        {
+          "x": 1316,
+          "y": 881,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "Lowest annual minimum in this series"
+        }
+      ]
+    },
+    {
+      "start": 42000,
+      "end": 47000,
+      "text": "The low was in 2012. Despite the ups and downs, ice area fell overall.",
+      "targets": [
+        {
+          "x": 1316,
+          "y": 881,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "Lowest annual minimum in this series"
+        },
+        {
+          "x": 310,
+          "y": 307,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "First annual minimum"
+        },
+        {
+          "x": 1590,
+          "y": 684,
+          "w": 16,
+          "h": 16,
+          "kind": "control",
+          "label": "Final annual minimum"
+        }
+      ]
+    }
+  ]
+}

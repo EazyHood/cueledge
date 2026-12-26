@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:04,500
+Why call a half-lit Moon a quarter?
+
+2
+00:00:04,500 --> 00:00:09,000
+The Sun lights half of the Moon’s surface.
+
+3
+00:00:09,000 --> 00:00:13,500
+At first quarter we see half the disc lit up.
+
+4
+00:00:13,500 --> 00:00:18,000
+The lunar cycle begins at new Moon.
+
+5
+00:00:18,000 --> 00:00:22,500
+Count the days until the next new Moon.
+
+6
+00:00:22,500 --> 00:00:27,000
+A quarter of the cycle takes about a week.
+
+7
+00:00:27,000 --> 00:00:31,500
+How far through the cycle is a full Moon?
+
+8
+00:00:31,500 --> 00:00:36,000
+Half a cycle. Now the whole disc looks bright.

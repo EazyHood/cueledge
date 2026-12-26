@@ -1,0 +1,21 @@
+body{background:#f7f8fc}
+main{width:min(940px,94%);margin:auto;padding:0 0 3rem}
+header,.standalone,.transport,.files{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+header{padding:1.25em 0;border-bottom:1px solid var(--border);margin-bottom:2em}
+.standalone{font-size:.9rem;color:var(--mute)}
+.intro{color:var(--mute);margin:10px 0 23px}
+.transport{margin:12px 0 20px}
+#position{color:var(--mute);font-family:var(--mono);font-size:.84rem}
+details{border-top:1px solid var(--border);padding:17px 0}
+summary{font-weight:700;font-size:1.13rem}
+details p{margin:12px 0;color:var(--mute);overflow-wrap:anywhere}
+ol{margin:1em 0;padding:0;list-style:none}
+li button{font-weight:450;display:flex;align-items:baseline;gap:20px;width:100%;text-align:start;padding:13px 14px;line-height:1.45;border-radius:9px}
+li .time{color:var(--accent)}
+li button:hover{background:#eef0f7}
+li button[aria-current]{background:#dfe7ff;box-shadow:inset 4px 0 0 var(--accent)}
+li button span:last-child{overflow-wrap:anywhere;white-space:pre-wrap}
+.files{justify-content:flex-start;margin:12px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:40vh;overflow:auto}
+footer{color:var(--mute);font-size:.8rem;border-top:1px solid var(--border);padding:20px 0}
+@media(max-width:420px){.signature{font-size:1.25rem}.signature svg{width:28px}.standalone{font-size:.82rem}.transport{gap:2px}.text-btn{padding-inline:3px;font-size:.93rem}}

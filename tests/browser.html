@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CueLedge · browser checks</title>
+  <link rel="stylesheet" href="./art/fonts.css">
+  <link rel="stylesheet" href="./core/view.css">
+  <style>
+  main{max-width:980px;padding:30px;margin:auto}h1,h2{margin:10px 0 20px}p{margin:10px 0}
+  .checks{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}pre{white-space:pre-wrap;font-size:13px}
+  table{border-collapse:collapse}td,th{padding:5px 10px;border:1px solid var(--border);text-align:right}
+  #host{min-width:0;margin-bottom:30px}.viewer .image{width:100%}
+  #readback{width:min(100%,880px);height:640px;border:1px solid var(--border)}
+  #log{max-height:290px;overflow:auto}.notice{padding:9px 14px;background:#eef1fa}
+  </style>
+  <script type="module" src="./cases.js"></script>
+</head>
+<body><main>
+  <h1>Playback checks</h1>
+  <p>Run from the local checkout with <code>node tools/serve.mjs --checks</code>. The first three checks use synthetic or bundled material.</p>
+  <div class="checks">
+    <button class="btn primary" id="en">Check English lesson</button>
+    <button class="btn primary" id="es">Check Spanish lesson</button>
+    <button class="btn" id="drill">Check synthetic drill</button>
+    <button class="btn" id="save" disabled>Save measurements</button>
+  </div>
+  <details>
+    <summary>Test an external scientific visualization</summary>
+    <p>Choose the original 1080p WebM with the graph from <a href="https://science.nasa.gov/svs/annual-arctic-sea-ice-minimum-area-1979-2022/" target="_blank" rel="noopener noreferrer">NASA Scientific Visualization Studio, 5002</a>. The browser compares the file fingerprint before running this check. Nothing is uploaded.</p>
+    <div class="checks"><label>NASA video <input type="file" id="ice-video" accept=".webm"></label>
+    <button class="btn" id="ice">Check Arctic graph</button></div>
+  </details>
+  <p class="notice" id="result" role="status">Ready</p>
+  <pre id="log"></pre>
+  <div id="grid"></div>
+  <p>Target counts refer to intersections with 10% or more of a reference rectangle. The table uses the visible Original preview as the starting point. The JSON also estimates a forced bottom position for text too tall to overlay.</p>
+  <div id="host" class="viewer"></div>
+  <h2>Reader built from the same inputs</h2>
+  <iframe title="Export readback" id="readback"></iframe>
+  <div class="checks"><button class="btn" disabled id="html">Download the checked player</button></div>
+</main></body></html>

@@ -1,0 +1,181 @@
+{
+  "width": 1280,
+  "height": 720,
+  "rows": [
+    {
+      "start": 0,
+      "end": 4000,
+      "text": "Choose Curve to draw a leaf with two arcs.",
+      "targets": [
+        {
+          "x": 577,
+          "y": 618,
+          "w": 126,
+          "h": 60,
+          "kind": "control"
+        }
+      ]
+    },
+    {
+      "start": 4000,
+      "end": 8000,
+      "text": "Connect the two squares, starting on the left.",
+      "targets": [
+        {
+          "x": 459,
+          "y": 66,
+          "w": 364,
+          "h": 34,
+          "kind": "label"
+        },
+        {
+          "x": 242,
+          "y": 346,
+          "w": 28,
+          "h": 28,
+          "kind": "control"
+        },
+        {
+          "x": 1010,
+          "y": 346,
+          "w": 28,
+          "h": 28,
+          "kind": "control"
+        }
+      ]
+    },
+    {
+      "start": 8000,
+      "end": 12000,
+      "text": "Set the handle offset to minus 288 pixels.",
+      "targets": [
+        {
+          "x": 534,
+          "y": 21,
+          "w": 214,
+          "h": 26,
+          "kind": "label"
+        },
+        {
+          "x": 562,
+          "y": 607,
+          "w": 156,
+          "h": 60,
+          "kind": "control"
+        }
+      ]
+    },
+    {
+      "start": 12000,
+      "end": 16000,
+      "text": "Make a copy of the curve.",
+      "targets": [
+        {
+          "x": 519,
+          "y": 627,
+          "w": 242,
+          "h": 60,
+          "kind": "control"
+        }
+      ]
+    },
+    {
+      "start": 16000,
+      "end": 20000,
+      "text": "Flip the copy across the center line.",
+      "targets": [
+        {
+          "x": 529,
+          "y": 39,
+          "w": 222,
+          "h": 60,
+          "kind": "control"
+        }
+      ]
+    },
+    {
+      "start": 20000,
+      "end": 24000,
+      "text": "Drag the orange dot up to the dashed guide.",
+      "targets": [
+        {
+          "x": 625,
+          "y": 633,
+          "w": 30,
+          "h": 30,
+          "kind": "manual"
+        }
+      ]
+    },
+    {
+      "start": 24000,
+      "end": 28000,
+      "text": "Join both tips to close the shape.",
+      "targets": [
+        {
+          "x": 537,
+          "y": 58,
+          "w": 206,
+          "h": 34,
+          "kind": "label"
+        },
+        {
+          "x": 561,
+          "y": 612,
+          "w": 158,
+          "h": 60,
+          "kind": "control"
+        }
+      ]
+    },
+    {
+      "start": 28000,
+      "end": 32000,
+      "text": "Pick Forest for the fill.",
+      "targets": [
+        {
+          "x": 852,
+          "y": 481,
+          "w": 172,
+          "h": 60,
+          "kind": "control"
+        }
+      ]
+    },
+    {
+      "start": 32000,
+      "end": 36000,
+      "text": "Choose No stroke to remove the dark outline around the leaf.",
+      "targets": [
+        {
+          "x": 551,
+          "y": 51,
+          "w": 178,
+          "h": 60,
+          "kind": "control"
+        }
+      ]
+    },
+    {
+      "start": 36000,
+      "end": 40000,
+      "text": "Export the leaf as an SVG so its edges stay sharp when you resize it.",
+      "targets": [
+        {
+          "x": 581,
+          "y": 514,
+          "w": 118,
+          "h": 34,
+          "kind": "label"
+        },
+        {
+          "x": 541,
+          "y": 621,
+          "w": 198,
+          "h": 60,
+          "kind": "control"
+        }
+      ]
+    }
+  ]
+}

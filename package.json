@@ -12,7 +12,8 @@
     "start": "node tools/serve.mjs",
     "test": "node --test tests/*.test.mjs",
     "holdout": "node tests/holdout.mjs",
-    "verify": "node tools/verify.mjs"
+    "verify": "node tools/verify.mjs",
+    "bundle": "node tools/bundle.mjs"
   },
   "devDependencies": {
     "@fontsource-variable/atkinson-hyperlegible-next": "6.0.0",

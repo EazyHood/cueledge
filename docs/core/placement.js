@@ -77,7 +77,7 @@ export function assess(rows) {
     const place=path[i]
     const forced=row.pin && row.pin!=='auto'
     const reason=forced&&row.pin===place?'pin':
-      forced?'fallback':bottom.reason||(place==='top'?'stable':'clear')
+      forced?'fallback':bottom.reason||(place==='bottom'?'clear':place==='top'&&top.cells<bottom.cells?'fewer':'stable')
     return {bottom,top,place,reason}
   })
 }

@@ -1,0 +1,3489 @@
+{
+  "fixture": "ice",
+  "total": 30,
+  "backend": "WASM SIMD",
+  "elapsed": 4856,
+  "comparisons": [
+    {
+      "marked": false,
+      "auto": {
+        "scale": 100,
+        "width": 320,
+        "height": 180,
+        "cues": 10,
+        "original": 10,
+        "blocked": 0,
+        "top": 0,
+        "bottom": 0,
+        "below": 10,
+        "changes": 0,
+        "breakdown": {
+          "fit": 1,
+          "keep": 0,
+          "ink": 9,
+          "missing": 0
+        }
+      },
+      "targets": 26,
+      "forced": {
+        "touched": 13,
+        "blocked": 13,
+        "cues": 8,
+        "byKind": {
+          "label": 8,
+          "control": 5,
+          "manual": 0
+        }
+      },
+      "original": {
+        "touched": 11,
+        "blocked": 11,
+        "cues": 7,
+        "byKind": {
+          "label": 8,
+          "control": 3,
+          "manual": 0
+        }
+      },
+      "adaptive": {
+        "touched": 0,
+        "blocked": 0,
+        "cues": 0,
+        "byKind": {
+          "label": 0,
+          "control": 0,
+          "manual": 0
+        }
+      },
+      "fixedOutside": 10,
+      "movedOnClearForced": 2,
+      "clearInOriginal": 3,
+      "changedOnClear": 2,
+      "details": [
+        {
+          "i": 0,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000004,
+              "original": 1.0000000000000004,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000002,
+              "original": 1.0000000000000002,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.682176038953993,
+            "w": 0.9,
+            "h": 0.2728588104248047
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.5640856340196397,
+            "w": 0.9,
+            "h": 0.3909143659803603
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marked": false,
+      "auto": {
+        "scale": 150,
+        "width": 320,
+        "height": 180,
+        "cues": 10,
+        "original": 10,
+        "blocked": 0,
+        "top": 0,
+        "bottom": 0,
+        "below": 10,
+        "changes": 0,
+        "breakdown": {
+          "fit": 10,
+          "keep": 0,
+          "ink": 0,
+          "missing": 0
+        }
+      },
+      "targets": 26,
+      "forced": {
+        "touched": 20,
+        "blocked": 20,
+        "cues": 9,
+        "byKind": {
+          "label": 11,
+          "control": 9,
+          "manual": 0
+        }
+      },
+      "original": {
+        "touched": 0,
+        "blocked": 0,
+        "cues": 0,
+        "byKind": {
+          "label": 0,
+          "control": 0,
+          "manual": 0
+        }
+      },
+      "adaptive": {
+        "touched": 0,
+        "blocked": 0,
+        "cues": 0,
+        "byKind": {
+          "label": 0,
+          "control": 0,
+          "manual": 0
+        }
+      },
+      "fixedOutside": 10,
+      "movedOnClearForced": 1,
+      "clearInOriginal": 10,
+      "changedOnClear": 0,
+      "details": [
+        {
+          "i": 0,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.3685416666666667,
+            "w": 0.9,
+            "h": 0.5864583333333333
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.3685416666666667,
+            "w": 0.9,
+            "h": 0.5864583333333333
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.3685416666666667,
+            "w": 0.9,
+            "h": 0.5864583333333333
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.3685416666666667,
+            "w": 0.9,
+            "h": 0.5864583333333333
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0.23899999999999758,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 1.0000000000000047,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.545625,
+            "w": 0.9,
+            "h": 0.40937500000000004
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.3685416666666667,
+            "w": 0.9,
+            "h": 0.5864583333333333
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000004,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.3685416666666667,
+            "w": 0.9,
+            "h": 0.5864583333333333
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000018,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.3685416666666667,
+            "w": 0.9,
+            "h": 0.5864583333333333
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000002,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.3685416666666667,
+            "w": 0.9,
+            "h": 0.5864583333333333
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.1914583333333333,
+            "w": 0.9,
+            "h": 0.7635416666666667
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 1.000000000000001,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marked": false,
+      "auto": {
+        "scale": 200,
+        "width": 320,
+        "height": 180,
+        "cues": 10,
+        "original": 10,
+        "blocked": 0,
+        "top": 0,
+        "bottom": 0,
+        "below": 10,
+        "changes": 0,
+        "breakdown": {
+          "fit": 10,
+          "keep": 0,
+          "ink": 0,
+          "missing": 0
+        }
+      },
+      "targets": 26,
+      "forced": {
+        "touched": 26,
+        "blocked": 26,
+        "cues": 10,
+        "byKind": {
+          "label": 12,
+          "control": 14,
+          "manual": 0
+        }
+      },
+      "original": {
+        "touched": 0,
+        "blocked": 0,
+        "cues": 0,
+        "byKind": {
+          "label": 0,
+          "control": 0,
+          "manual": 0
+        }
+      },
+      "adaptive": {
+        "touched": 0,
+        "blocked": 0,
+        "cues": 0,
+        "byKind": {
+          "label": 0,
+          "control": 0,
+          "manual": 0
+        }
+      },
+      "fixedOutside": 10,
+      "movedOnClearForced": 0,
+      "clearInOriginal": 10,
+      "changedOnClear": 0,
+      "details": [
+        {
+          "i": 0,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": -0.0630555555555556,
+            "w": 0.9,
+            "h": 1.0180555555555557
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999999,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 1.000000000000001,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": -0.2991666666666665,
+            "w": 0.9,
+            "h": 1.2541666666666667
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": -0.0630555555555556,
+            "w": 0.9,
+            "h": 1.0180555555555557
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": -0.0630555555555556,
+            "w": 0.9,
+            "h": 1.0180555555555557
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 1.0000000000000004,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 1.0000000000000047,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": 0.17305555555555555,
+            "w": 0.9,
+            "h": 0.7819444444444444
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 1.0000000000000047,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 1.0000000000000027,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": -0.0630555555555556,
+            "w": 0.9,
+            "h": 1.0180555555555557
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000004,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": -0.0630555555555556,
+            "w": 0.9,
+            "h": 1.0180555555555557
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000018,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": -0.0630555555555556,
+            "w": 0.9,
+            "h": 1.0180555555555557
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000002,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": -0.0630555555555556,
+            "w": 0.9,
+            "h": 1.0180555555555557
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.999999999999943,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 1.0000000000000497,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "place": "below",
+          "forced": {
+            "x": 0.05000000000000001,
+            "y": -0.2991666666666665,
+            "w": 0.9,
+            "h": 1.2541666666666667
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 1.000000000000001,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marked": false,
+      "auto": {
+        "scale": 100,
+        "width": 640,
+        "height": 360,
+        "cues": 10,
+        "original": 10,
+        "blocked": 0,
+        "top": 0,
+        "bottom": 0,
+        "below": 10,
+        "changes": 0,
+        "breakdown": {
+          "fit": 0,
+          "keep": 0,
+          "ink": 10,
+          "missing": 0
+        }
+      },
+      "targets": 26,
+      "forced": {
+        "touched": 9,
+        "blocked": 9,
+        "cues": 6,
+        "byKind": {
+          "label": 7,
+          "control": 2,
+          "manual": 0
+        }
+      },
+      "original": {
+        "touched": 9,
+        "blocked": 9,
+        "cues": 6,
+        "byKind": {
+          "label": 7,
+          "control": 2,
+          "manual": 0
+        }
+      },
+      "adaptive": {
+        "touched": 0,
+        "blocked": 0,
+        "cues": 0,
+        "byKind": {
+          "label": 0,
+          "control": 0,
+          "manual": 0
+        }
+      },
+      "fixedOutside": 10,
+      "movedOnClearForced": 4,
+      "clearInOriginal": 4,
+      "changedOnClear": 4,
+      "details": [
+        {
+          "i": 0,
+          "place": "below",
+          "forced": {
+            "x": 0.11343588829040527,
+            "y": 0.8617767333984375,
+            "w": 0.7731282711029053,
+            "h": 0.09322916666666667
+          },
+          "original": {
+            "x": 0.11343588829040527,
+            "y": 0.8617767333984375,
+            "w": 0.7731282711029053,
+            "h": 0.09322916666666667
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "place": "below",
+          "forced": {
+            "x": 0.053116893768310545,
+            "y": 0.8617767333984375,
+            "w": 0.8937663078308106,
+            "h": 0.09322916666666667
+          },
+          "original": {
+            "x": 0.053116893768310545,
+            "y": 0.8617767333984375,
+            "w": 0.8937663078308106,
+            "h": 0.09322916666666667
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "place": "below",
+          "forced": {
+            "x": 0.09138998985290528,
+            "y": 0.8617767333984375,
+            "w": 0.8172201156616211,
+            "h": 0.09322916666666667
+          },
+          "original": {
+            "x": 0.09138998985290528,
+            "y": 0.8617767333984375,
+            "w": 0.8172201156616211,
+            "h": 0.09322916666666667
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "place": "below",
+          "forced": {
+            "x": 0.055460643768310544,
+            "y": 0.8617767333984375,
+            "w": 0.8890788078308105,
+            "h": 0.09322916666666667
+          },
+          "original": {
+            "x": 0.055460643768310544,
+            "y": 0.8617767333984375,
+            "w": 0.8890788078308105,
+            "h": 0.09322916666666667
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "place": "below",
+          "forced": {
+            "x": 0.17806806564331054,
+            "y": 0.8617767333984375,
+            "w": 0.6438639640808106,
+            "h": 0.09322916666666667
+          },
+          "original": {
+            "x": 0.17806806564331054,
+            "y": 0.8617767333984375,
+            "w": 0.6438639640808106,
+            "h": 0.09322916666666667
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "place": "below",
+          "forced": {
+            "x": 0.11442060470581054,
+            "y": 0.8617767333984375,
+            "w": 0.7711588859558105,
+            "h": 0.09322916666666667
+          },
+          "original": {
+            "x": 0.11442060470581054,
+            "y": 0.8617767333984375,
+            "w": 0.7711588859558105,
+            "h": 0.09322916666666667
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000004,
+              "original": 1.0000000000000004,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "place": "below",
+          "forced": {
+            "x": 0.10142416954040527,
+            "y": 0.8617767333984375,
+            "w": 0.7971517086029053,
+            "h": 0.09322916666666667
+          },
+          "original": {
+            "x": 0.10142416954040527,
+            "y": 0.8617767333984375,
+            "w": 0.7971517086029053,
+            "h": 0.09322916666666667
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "place": "below",
+          "forced": {
+            "x": 0.12797040939331056,
+            "y": 0.8617767333984375,
+            "w": 0.7440592765808105,
+            "h": 0.09322916666666667
+          },
+          "original": {
+            "x": 0.12797040939331056,
+            "y": 0.8617767333984375,
+            "w": 0.7440592765808105,
+            "h": 0.09322916666666667
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.7906829833984375,
+            "w": 0.9,
+            "h": 0.16432291666666668
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.7906829833984375,
+            "w": 0.9,
+            "h": 0.16432291666666668
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.7906829833984375,
+            "w": 0.9,
+            "h": 0.16432291666666668
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.7906829833984375,
+            "w": 0.9,
+            "h": 0.16432291666666668
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marked": false,
+      "auto": {
+        "scale": 150,
+        "width": 640,
+        "height": 360,
+        "cues": 10,
+        "original": 10,
+        "blocked": 0,
+        "top": 0,
+        "bottom": 0,
+        "below": 10,
+        "changes": 0,
+        "breakdown": {
+          "fit": 0,
+          "keep": 0,
+          "ink": 10,
+          "missing": 0
+        }
+      },
+      "targets": 26,
+      "forced": {
+        "touched": 12,
+        "blocked": 12,
+        "cues": 8,
+        "byKind": {
+          "label": 8,
+          "control": 4,
+          "manual": 0
+        }
+      },
+      "original": {
+        "touched": 12,
+        "blocked": 12,
+        "cues": 8,
+        "byKind": {
+          "label": 8,
+          "control": 4,
+          "manual": 0
+        }
+      },
+      "adaptive": {
+        "touched": 0,
+        "blocked": 0,
+        "cues": 0,
+        "byKind": {
+          "label": 0,
+          "control": 0,
+          "manual": 0
+        }
+      },
+      "fixedOutside": 10,
+      "movedOnClearForced": 2,
+      "clearInOriginal": 2,
+      "changedOnClear": 2,
+      "details": [
+        {
+          "i": 0,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000004,
+              "original": 1.0000000000000004,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.11719512939453404,
+              "original": 0.11719512939453404,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000002,
+              "original": 1.0000000000000002,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708448961046007,
+            "w": 0.9,
+            "h": 0.24655672709147136
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marked": false,
+      "auto": {
+        "scale": 200,
+        "width": 640,
+        "height": 360,
+        "cues": 10,
+        "original": 10,
+        "blocked": 0,
+        "top": 0,
+        "bottom": 0,
+        "below": 10,
+        "changes": 0,
+        "breakdown": {
+          "fit": 5,
+          "keep": 0,
+          "ink": 5,
+          "missing": 0
+        }
+      },
+      "targets": 26,
+      "forced": {
+        "touched": 17,
+        "blocked": 17,
+        "cues": 9,
+        "byKind": {
+          "label": 10,
+          "control": 7,
+          "manual": 0
+        }
+      },
+      "original": {
+        "touched": 7,
+        "blocked": 7,
+        "cues": 4,
+        "byKind": {
+          "label": 6,
+          "control": 1,
+          "manual": 0
+        }
+      },
+      "adaptive": {
+        "touched": 0,
+        "blocked": 0,
+        "cues": 0,
+        "byKind": {
+          "label": 0,
+          "control": 0,
+          "manual": 0
+        }
+      },
+      "fixedOutside": 10,
+      "movedOnClearForced": 1,
+      "clearInOriginal": 6,
+      "changedOnClear": 1,
+      "details": [
+        {
+          "i": 0,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.6262442694769965,
+            "w": 0.9,
+            "h": 0.32876158820258244
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.6262442694769965,
+            "w": 0.9,
+            "h": 0.32876158820258244
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.484021962483724,
+            "w": 0.9,
+            "h": 0.47097803751627604
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.6285673609319721,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.6262442694769965,
+            "w": 0.9,
+            "h": 0.32876158820258244
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.6262442694769965,
+            "w": 0.9,
+            "h": 0.32876158820258244
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.484021962483724,
+            "w": 0.9,
+            "h": 0.47097803751627604
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.6262442694769965,
+            "w": 0.9,
+            "h": 0.32876158820258244
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.6262442694769965,
+            "w": 0.9,
+            "h": 0.32876158820258244
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.6262442694769965,
+            "w": 0.9,
+            "h": 0.32876158820258244
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.6262442694769965,
+            "w": 0.9,
+            "h": 0.32876158820258244
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000004,
+              "original": 1.0000000000000004,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.484021962483724,
+            "w": 0.9,
+            "h": 0.47097803751627604
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000018,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.6410175323486296,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.6262442694769965,
+            "w": 0.9,
+            "h": 0.32876158820258244
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.6262442694769965,
+            "w": 0.9,
+            "h": 0.32876158820258244
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000002,
+              "original": 1.0000000000000002,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.484021962483724,
+            "w": 0.9,
+            "h": 0.47097803751627604
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.484021962483724,
+            "w": 0.9,
+            "h": 0.47097803751627604
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marked": false,
+      "auto": {
+        "scale": 100,
+        "width": 880,
+        "height": 495,
+        "cues": 10,
+        "original": 10,
+        "blocked": 0,
+        "top": 0,
+        "bottom": 0,
+        "below": 10,
+        "changes": 0,
+        "breakdown": {
+          "fit": 0,
+          "keep": 0,
+          "ink": 10,
+          "missing": 0
+        }
+      },
+      "targets": 26,
+      "forced": {
+        "touched": 9,
+        "blocked": 9,
+        "cues": 6,
+        "byKind": {
+          "label": 7,
+          "control": 2,
+          "manual": 0
+        }
+      },
+      "original": {
+        "touched": 9,
+        "blocked": 9,
+        "cues": 6,
+        "byKind": {
+          "label": 7,
+          "control": 2,
+          "manual": 0
+        }
+      },
+      "adaptive": {
+        "touched": 0,
+        "blocked": 0,
+        "cues": 0,
+        "byKind": {
+          "label": 0,
+          "control": 0,
+          "manual": 0
+        }
+      },
+      "fixedOutside": 10,
+      "movedOnClearForced": 4,
+      "clearInOriginal": 4,
+      "changedOnClear": 4,
+      "details": [
+        {
+          "i": 0,
+          "place": "below",
+          "forced": {
+            "x": 0.11343515569513495,
+            "y": 0.8617636324179293,
+            "w": 0.7731297579678622,
+            "h": 0.09324494949494949
+          },
+          "original": {
+            "x": 0.11343515569513495,
+            "y": 0.8617636324179293,
+            "w": 0.7731297579678622,
+            "h": 0.09324494949494949
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "place": "below",
+          "forced": {
+            "x": 0.05311317443847656,
+            "y": 0.8617636324179293,
+            "w": 0.893773720481179,
+            "h": 0.09324494949494949
+          },
+          "original": {
+            "x": 0.05311317443847656,
+            "y": 0.8617636324179293,
+            "w": 0.893773720481179,
+            "h": 0.09324494949494949
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "place": "below",
+          "forced": {
+            "x": 0.09138259887695313,
+            "y": 0.8617636324179293,
+            "w": 0.8172348716042258,
+            "h": 0.09324494949494949
+          },
+          "original": {
+            "x": 0.09138259887695313,
+            "y": 0.8617636324179293,
+            "w": 0.8172348716042258,
+            "h": 0.09324494949494949
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "place": "below",
+          "forced": {
+            "x": 0.055456924438476565,
+            "y": 0.8617636324179293,
+            "w": 0.889086220481179,
+            "h": 0.09324494949494949
+          },
+          "original": {
+            "x": 0.055456924438476565,
+            "y": 0.8617636324179293,
+            "w": 0.889086220481179,
+            "h": 0.09324494949494949
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "place": "below",
+          "forced": {
+            "x": 0.17806583751331675,
+            "y": 0.8617636324179293,
+            "w": 0.6438683943314986,
+            "h": 0.09324494949494949
+          },
+          "original": {
+            "x": 0.17806583751331675,
+            "y": 0.8617636324179293,
+            "w": 0.6438683943314986,
+            "h": 0.09324494949494949
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "place": "below",
+          "forced": {
+            "x": 0.11441171819513495,
+            "y": 0.8617636324179293,
+            "w": 0.7711766329678622,
+            "h": 0.09324494949494949
+          },
+          "original": {
+            "x": 0.11441171819513495,
+            "y": 0.8617636324179293,
+            "w": 0.7711766329678622,
+            "h": 0.09324494949494949
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000004,
+              "original": 1.0000000000000004,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "place": "below",
+          "forced": {
+            "x": 0.10142045454545455,
+            "y": 0.8617636324179293,
+            "w": 0.7971590909090909,
+            "h": 0.09324494949494949
+          },
+          "original": {
+            "x": 0.10142045454545455,
+            "y": 0.8617636324179293,
+            "w": 0.7971590909090909,
+            "h": 0.09324494949494949
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "place": "below",
+          "forced": {
+            "x": 0.12797112898393112,
+            "y": 0.8617636324179293,
+            "w": 0.7440578113902699,
+            "h": 0.09324494949494949
+          },
+          "original": {
+            "x": 0.12797112898393112,
+            "y": 0.8617636324179293,
+            "w": 0.7440578113902699,
+            "h": 0.09324494949494949
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.7906777738320707,
+            "w": 0.9,
+            "h": 0.16433080808080808
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.7906777738320707,
+            "w": 0.9,
+            "h": 0.16433080808080808
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.7906777738320707,
+            "w": 0.9,
+            "h": 0.16433080808080808
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.7906777738320707,
+            "w": 0.9,
+            "h": 0.16433080808080808
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marked": false,
+      "auto": {
+        "scale": 150,
+        "width": 880,
+        "height": 495,
+        "cues": 10,
+        "original": 10,
+        "blocked": 0,
+        "top": 0,
+        "bottom": 0,
+        "below": 10,
+        "changes": 0,
+        "breakdown": {
+          "fit": 0,
+          "keep": 0,
+          "ink": 10,
+          "missing": 0
+        }
+      },
+      "targets": 26,
+      "forced": {
+        "touched": 12,
+        "blocked": 12,
+        "cues": 8,
+        "byKind": {
+          "label": 8,
+          "control": 4,
+          "manual": 0
+        }
+      },
+      "original": {
+        "touched": 12,
+        "blocked": 12,
+        "cues": 8,
+        "byKind": {
+          "label": 8,
+          "control": 4,
+          "manual": 0
+        }
+      },
+      "adaptive": {
+        "touched": 0,
+        "blocked": 0,
+        "cues": 0,
+        "byKind": {
+          "label": 0,
+          "control": 0,
+          "manual": 0
+        }
+      },
+      "fixedOutside": 10,
+      "movedOnClearForced": 2,
+      "clearInOriginal": 2,
+      "changedOnClear": 2,
+      "details": [
+        {
+          "i": 0,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000004,
+              "original": 1.0000000000000004,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.11647727272727712,
+              "original": 0.11647727272727712,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000002,
+              "original": 1.0000000000000002,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.708459595959596,
+            "w": 0.9,
+            "h": 0.24654883182410037
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "marked": false,
+      "auto": {
+        "scale": 200,
+        "width": 880,
+        "height": 495,
+        "cues": 10,
+        "original": 10,
+        "blocked": 0,
+        "top": 0,
+        "bottom": 0,
+        "below": 10,
+        "changes": 0,
+        "breakdown": {
+          "fit": 5,
+          "keep": 0,
+          "ink": 5,
+          "missing": 0
+        }
+      },
+      "targets": 26,
+      "forced": {
+        "touched": 17,
+        "blocked": 17,
+        "cues": 9,
+        "byKind": {
+          "label": 10,
+          "control": 7,
+          "manual": 0
+        }
+      },
+      "original": {
+        "touched": 7,
+        "blocked": 7,
+        "cues": 4,
+        "byKind": {
+          "label": 6,
+          "control": 1,
+          "manual": 0
+        }
+      },
+      "adaptive": {
+        "touched": 0,
+        "blocked": 0,
+        "cues": 0,
+        "byKind": {
+          "label": 0,
+          "control": 0,
+          "manual": 0
+        }
+      },
+      "fixedOutside": 10,
+      "movedOnClearForced": 1,
+      "clearInOriginal": 6,
+      "changedOnClear": 1,
+      "details": [
+        {
+          "i": 0,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.626220579821654,
+            "w": 0.9,
+            "h": 0.3287878787878788
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.626220579821654,
+            "w": 0.9,
+            "h": 0.3287878787878788
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 1,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.48399829594775884,
+            "w": 0.9,
+            "h": 0.4710017040522412
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.6286879263038699,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 2,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.626220579821654,
+            "w": 0.9,
+            "h": 0.3287878787878788
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.626220579821654,
+            "w": 0.9,
+            "h": 0.3287878787878788
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0.9999999999999991,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 3,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.48399829594775884,
+            "w": 0.9,
+            "h": 0.4710017040522412
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999991,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 4,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.626220579821654,
+            "w": 0.9,
+            "h": 0.3287878787878788
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.626220579821654,
+            "w": 0.9,
+            "h": 0.3287878787878788
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1,
+              "original": 1,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 5,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.626220579821654,
+            "w": 0.9,
+            "h": 0.3287878787878788
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.626220579821654,
+            "w": 0.9,
+            "h": 0.3287878787878788
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000004,
+              "original": 1.0000000000000004,
+              "adaptive": 0
+            },
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0.9999999999999998,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 6,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.48399829594775884,
+            "w": 0.9,
+            "h": 0.4710017040522412
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000018,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.6426150235262764,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 7,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.626220579821654,
+            "w": 0.9,
+            "h": 0.3287878787878788
+          },
+          "original": {
+            "x": 0.05,
+            "y": 0.626220579821654,
+            "w": 0.9,
+            "h": 0.3287878787878788
+          },
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 1.0000000000000002,
+              "original": 1.0000000000000002,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0.9999999999999978,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 8,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.48399829594775884,
+            "w": 0.9,
+            "h": 0.4710017040522412
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "label",
+              "forced": 0.9999999999999998,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        },
+        {
+          "i": 9,
+          "place": "below",
+          "forced": {
+            "x": 0.05,
+            "y": 0.48399829594775884,
+            "w": 0.9,
+            "h": 0.4710017040522412
+          },
+          "original": null,
+          "adaptive": null,
+          "contacts": [
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0,
+              "original": 0,
+              "adaptive": 0
+            },
+            {
+              "kind": "control",
+              "forced": 0.9999999999999978,
+              "original": 0,
+              "adaptive": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
