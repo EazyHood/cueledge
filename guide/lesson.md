@@ -7,7 +7,7 @@
 A half-lit disc and the words “first quarter” appear together. Ask learners to make sense of the two fractions. In the editor, switch between **Original** and **Adaptive**. At some sizes the first caption hides the fraction beside the Moon. If the caption already sits outside the picture, try 100% on a wider screen.
 
 1. Pause at the first image. Ask what fraction of the visible disc looks bright.
-2. At 13.5 seconds, find the new Moon. Trace a whole cycle back to the next new Moon.
+2. At 16 seconds, find the new Moon. Trace a whole cycle back to the next new Moon.
 3. Pause at 29 seconds. Ask what fraction of a cycle has passed at full Moon. Resume for the answer.
 4. Change the text to 150%. Is the information you used still visible? Pick **Below video** to leave the whole frame open.
 
