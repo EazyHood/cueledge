@@ -95,9 +95,11 @@ async function openLesson({code,blocks,data}) {
     return id
   }}
   function node(){
-    const fields=new Map()
-    return {children:[],currentTime:0,paused:true,style:{setProperty(){}},
-      append(...children){this.children.push(...children)},remove(){},setAttribute(){},
+    const fields=new Map(),attrs=new Map()
+    return {children:[],currentTime:0,paused:true,readyState:4,style:{setProperty(){}},
+      pause(){this.paused=true},
+      append(...children){this.children.push(...children)},remove(){},
+      setAttribute(k,v){attrs.set(k,v)},getAttribute(k){return attrs.get(k)},removeAttribute(k){attrs.delete(k)},
       addEventListener(name,fn){this['on'+name]=fn},click(){downloads.set(this.download,blobs.get(this.href))},
       querySelector(key){if(!fields.has(key))fields.set(key,node());return fields.get(key)},
       querySelectorAll(){return []},getBoundingClientRect(){return {width:0,height:0}}}
@@ -105,7 +107,7 @@ async function openLesson({code,blocks,data}) {
   const document={...node(),createElement:node,documentElement:{lang:data.lang},body:node(),
     getElementById:id=>({textContent:blocks.get(id),remove(){}}),fonts:{...node(),ready:Promise.resolve()}}
   runInNewContext(code,{document,TextDecoder,atob,Blob,URL:urls,AbortController,
-    ResizeObserver:class {observe(){}},setTimeout(){}},{timeout:3000})
+    ResizeObserver:class {observe(){}},setTimeout(){},cancelAnimationFrame(){}},{timeout:3000})
   await new Promise(resolve=>setImmediate(resolve))
   const main=document.querySelector('main')
   const q=selector=>main.querySelector(selector)
@@ -116,7 +118,7 @@ async function openLesson({code,blocks,data}) {
   const player=q('#lesson')
   q('#vtt').onclick()
   q('#srt').onclick()
-  return {markup:main.innerHTML,controls:player.innerHTML,media:blobs.get(player.querySelector('video').src),downloads}
+  return {player,q,markup:main.innerHTML,controls:player.innerHTML,media:blobs.get(player.querySelector('video').src),downloads}
 }
 
 for(const lang of ['en','es'])test('Offline reader distinguishes scanned and fixed lessons · '+lang,async()=>{
@@ -152,4 +154,36 @@ test('A teacher can start below without discarding the adaptive map',async()=>{
   assert.match(controls,/data-mode="fixed" aria-pressed="true"/u)
   assert.match(controls,/data-mode="auto" aria-pressed="false"/u)
   assert.equal(serializeLesson({...source,startBelow:'yes'}).startBelow,undefined)
+})
+
+for(const lang of ['en','es'])test('Replay returns to Play when seeking away from the end · '+lang,async()=>{
+  const {player,q}=await openLesson(await render(fixture(lang)))
+  const video=player.querySelector('video')
+  const control=player.querySelector('[data-control="play"]')
+  const play=lang==='es'?'Reproducir':'Play',again=lang==='es'?'Repetir':'Replay'
+  const finish=()=>{
+    video.currentTime=2
+    video.onended()
+    assert.equal(control.getAttribute('aria-label'),again)
+    assert.equal(control.title,again)
+  }
+  finish()
+  q('#previous').onclick()
+  assert.equal(video.currentTime,.125)
+  assert.equal(control.getAttribute('aria-label'),play)
+  assert.equal(control.title,play)
+  finish()
+  video.currentTime=.7
+  video.onseeking()
+  assert.equal(control.getAttribute('aria-label'),play)
+  video.currentTime=2
+  video.onseeked()
+  assert.equal(control.getAttribute('aria-label'),again)
+  video.paused=false
+  video.currentTime=.6
+  video.ontimeupdate()
+  assert.equal(control.getAttribute('aria-label'),lang==='es'?'Pausar':'Pause')
+  video.pause()
+  video.onpause()
+  assert.equal(control.getAttribute('aria-label'),play)
 })

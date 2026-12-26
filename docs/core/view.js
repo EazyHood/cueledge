@@ -134,15 +134,12 @@ export class Viewer {
       this.clearError()
       this.onPlay()
       this.fitReadingArea()
-      setButton(this.playButton,'pause',b('Pause','Pausar'))
       this.follow()
     },{signal})
     v.addEventListener('pause',()=>{
-      setButton(this.playButton,'play',b('Play','Reproducir'))
       this.unfollow();this.sync()
     },{signal})
     v.addEventListener('ended',()=>{
-      setButton(this.playButton,'repeat',b('Replay','Repetir'))
       this.unfollow();this.sync(true)
     },{signal})
     for(const name of ['timeupdate','seeked','seeking'])v.addEventListener(name,()=>this.sync(),{signal})
@@ -164,10 +161,13 @@ export class Viewer {
     el.textContent=message;el.hidden=false
   }
   clearError(){this.root.querySelector('.view-err').hidden=true}
+  endsHere(t){
+    return this.media.ended||(t>0&&t>=this.lesson.duration-1)
+  }
   async toggle(){
     const v=this.media
     if(!v.paused){v.pause();return}
-    if(v.ended||this.clock()>=this.lesson.duration-1)this.jump(0,false)
+    if(this.endsHere(this.clock()))this.jump(0,false)
     try{await v.play()}catch(e){
       if(e.name!=='AbortError'&&!this.life.signal.aborted)
         this.error(this.b('Playback did not start. Check browser video support.','No se inició la reproducción. Comprueba el formato de vídeo.'))
@@ -220,6 +220,14 @@ export class Viewer {
   unfollow(){cancelAnimationFrame(this.raf)}
   sync(force=false){
     const t=this.clock(),v=this.media
+    // A paused seek away from the end fires neither play nor pause.
+    // Keep the accessible name, icon and tooltip aligned with toggle().
+    const action=!v.paused?'pause':this.endsHere(t)?'repeat':'play'
+    if(this.lastAction!==action){
+      this.lastAction=action
+      setButton(this.playButton,action,action==='pause'?this.b('Pause','Pausar'):
+        action==='repeat'?this.b('Replay','Repetir'):this.b('Play','Reproducir'))
+    }
     const index=activeCue(this.lesson.rows,t)
     if(force||index!==this.index){
       this.index=index;this.paint()
